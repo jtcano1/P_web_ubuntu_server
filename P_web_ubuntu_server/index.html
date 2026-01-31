@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructura Grid</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f4f6f8;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            background-color: #5792eb;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+        }
+
+        main {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        aside {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+
+        .card-info {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin-top: 15px;
+        }
+
+        img {
+            width: 70%;
+            border-radius: 15px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="row">
+            <div class="col-12">
+                <h2>Johanna Tatiana Cano Papa</h2>
+                <p>Laboratorio de Publicación Web en AWS</p>
+            </div>
+        </header>
+
+        <!-- Main + Aside -->
+        <div class="row mt-3">
+            <!-- Main -->
+            <main class="col-md-8">
+                <h4>Biografía</h4>
+                <p>
+                    Soy estudiante interesada en tecnología, redes y desarrollo web.
+                    Este sitio forma parte del laboratorio de la asignatura
+                    <strong>Aplicación de Sistemas Operativos</strong>,
+                    utilizando servicios de computación en la nube con Amazon EC2.
+                </p>
+                <p>
+                    Me gusta aprender sobre programación, redes y soluciones digitales,
+                    aplicando buenas prácticas en ambientes cloud.
+                </p>
+            </main>
+
+            <!-- Aside -->
+            <aside class="col-md-4">
+                <img src="F_Perfil.jpg" alt="Mi foto">
+            </aside>
+        </div>
+
+        <!-- Tres columnas -->
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="fortalezas">
+                    <h5>Fortalezas</h5>
+                    <p>Responsabilidad, creatividad y organización en el trabajo en equipo.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="fortalezas">
+                    <h5>Debilidades</h5>
+                    <p>Me impaciento un poco cuando los resultados tardan en verse.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="fortalezas">
+                    <h5>Habilidades</h5>
+                    <p>Manejo de herramientas digitales, comunicación efectiva y liderazgo.</p>
+                </div>
+            </div>
+        </div>
+        <br>
+
+        <!-- FOOTER -->
+        <footer class="row">
+            <div class="col-12">
+                APLICACIÓN SISTEMAS OPERATIVOS
+                <br>
+                NRC  29318 <br>
+                Servidor Web en AWS EC2
+
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/bootstrap.min.js"></script>
+</body>
+</html>
